@@ -1,3 +1,6 @@
+> [!NOTE]
+> I've scrapped the project. Please don't ask me to build another bridge bot because I will just not unless I need one myself.
+
 <h1 align="center">
   <img width="120" height="120" src="./images/icon.webp">
   <br>
